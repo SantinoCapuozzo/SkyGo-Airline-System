@@ -108,6 +108,35 @@ Microsoft SQL Server utilizado para gestionar:
 - Si la base de datos está configurada en una unidad específica, instalar el sistema en otra unidad sin permisos puede generar errores.
 - Se recomienda ejecutar el instalador como administrador.
 
+## Usuarios de prueba
+
+El sistema incluye usuarios predefinidos para testing:
+
+### 👑 Superusuario (rol completo)
+- Usuario: a  
+- Contraseña: a  
+- Rol: Administrador total (acceso completo al sistema)
+
+Permite:
+- Crear y modificar roles
+- Acceso total a todas las funcionalidades
+
+---
+
+### 🛠 Usuario administrador
+- Usuario: 44444444More  
+- Contraseña: a  
+- Rol: Administrador
+
+Permite:
+- Gestión operativa del sistema
+- Administración de reservas y vuelos
+- Acceso a módulos de mantenimiento según permisos
+
+⚠️ Estos usuarios son únicamente para pruebas y desarrollo.
+
+✔️ El sistema permite crear nuevos usuarios, modificar contraseñas y asignar roles personalizados desde el módulo de administración.
+
 ## Contenido del repositorio
 
 - Código fuente completo.
